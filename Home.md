@@ -3,6 +3,8 @@
 ### Backoffice BlueBear
 [BlueBear sur Github](https://github.com/CleverGaming/BlueBear)
 
+Symfony2, API Json, Javascript...
+
 #### Générateur et éditeur de tileset
 Permet d'uploader des images ou des sprites, et d'y associer un ensemble de métadonnées:
 
