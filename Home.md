@@ -1,3 +1,6 @@
+## Pitch
+> Un panda en captivité, drogué d'une boisson énergisante, le BlueBear, se révolte. Une évasion du zoo qui mènera à la plus grande des aventures est votre point de départ. En compagnie de vos amis pandas que vous aurez libérez, parcourez cet univers étrange et tuez les monstres qui se trouveront sur votre passage vers la capture de l'usine de cette boisson devenue votre obsession. Ce tactical RPG web à l'univers loufoque, vous permettra autant d'explorer que de construire, grâce à son éditeur de niveau et sa personnalisation des personnages.
+
 ## Structure du projet
 
 ### Backoffice BlueBear
@@ -37,5 +40,3 @@ L'objectif est de pouvoir se connecter à une API en JSON pour charger la carte 
 ### Jeu final
 À préciser.
 
-## Pitch
-Un panda en captivité, drogué d'une boisson énergisante, le BlueBear, se révolte. Une évasion du zoo qui mènera à la plus grande des aventures est votre point de départ. En compagnie de vos amis pandas que vous aurez libérez, parcourez cet univers étrange et tuez les monstres qui se trouveront sur votre passage vers la capture de l'usine de cette boisson devenue votre obsession. Ce tactical RPG web à l'univers loufoque, vous permettra autant d'explorer que de construire, grâce à son éditeur de niveau et sa personnalisation des personnages.
