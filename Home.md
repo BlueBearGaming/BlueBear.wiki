@@ -5,6 +5,7 @@
 
 #### Générateur et éditeur de tileset
 Permet d'uploader des images ou des sprites, et d'y associer un ensemble de métadonnées:
+
 * Nom
 * Taille
 * Catégorie
@@ -14,8 +15,8 @@ Permet d'uploader des images ou des sprites, et d'y associer un ensemble de mét
 * Keyframe Animation
 * Min/Max layer
 * ...
-Métadonnées qui permettent de définir des objets dans le système de jeu.
-Et de générer des [Texture Atlas](http://en.wikipedia.org/wiki/Texture_atlas) utilisable directement dans le moteur 2D.
+
+Métadonnées qui permettent de définir des objets dans le système de jeu et de générer des [Texture Atlas](http://en.wikipedia.org/wiki/Texture_atlas) utilisable directement dans le moteur 2D.
 
 #### Éditeur de carte
 Place les tiles, les objets et les personnages géographiquement en utilisant le moteur 2D pour peindre les objets sur une carte.
