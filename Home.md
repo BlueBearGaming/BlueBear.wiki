@@ -25,7 +25,9 @@ Gère les events à base de flux JSON pour les actions du joueur.
 
 ### Jikpoze 2D Engine
 [Jikpoze sur Github](https://github.com/CleverGaming/Jikpoze)
+
 [Démo online](http://chalnot.fr/jikpoze)
+
 Moteur de rendu 2D en [Dart](https://www.dartlang.org) avec [StageXL](http://stagexl.org) qui reprend l'API de Flash pour dessiner dans un context en Canvas/WebGL.
 L'objectif est de pouvoir se connecter à une API en JSON pour charger la carte et échanger des événements avec le serveur. 
 
