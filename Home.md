@@ -40,3 +40,6 @@ L'objectif est de pouvoir se connecter à une API en JSON pour charger la carte 
 ### Jeu final
 À préciser.
 
+![Sketch Ludo 2](https://raw.githubusercontent.com/CleverGaming/BlueBear/master/web/resources/Sketch311133513.png)
+
+![Sketch Ludo](https://raw.githubusercontent.com/CleverGaming/BlueBear/master/web/resources/Sketch12141040.png)
