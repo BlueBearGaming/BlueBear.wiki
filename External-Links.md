@@ -14,3 +14,7 @@
 * [The Door Problem [Article]](http://www.lizengland.com/blog/2014/04/the-door-problem/)
 * [Arts assets for game developers](http://letsmakegames.org/resources/art-assets-for-game-developers/)
 * [Sprite Database](http://spritedatabase.net/)
+
+
+## Level Design / Graphic Resources
+* [2D isometric tiles [Open Art Game]](http://opengameart.org/content/2d-isometric-tiles)
