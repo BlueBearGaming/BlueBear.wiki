@@ -18,3 +18,4 @@
 
 ## Level Design / Graphic Resources
 * [2D isometric tiles [Open Art Game]](http://opengameart.org/content/2d-isometric-tiles)
+* [Flump library (Flash to Json animation)](http://threerings.github.io/flump/)
